@@ -5,7 +5,7 @@ from main import simulate_game
 
 
 st.title('Monty Hall Problem Simulation')
-st.image('../assets/image.jpg')
+st.image('../assets/app_header.jpg')
 '''
 
 '''

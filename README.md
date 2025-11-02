@@ -1,5 +1,7 @@
 # 🎯 Monty Hall Problem Simulation
 
+![Image](assets/README_header.jpg)
+
 This project is an interactive **Streamlit** web app that simulates the famous **Monty Hall problem** — a probability puzzle based on a TV game show.
 It visually demonstrates the difference in win probabilities between **switching** and **not switching** the chosen door.
 
